@@ -1,15 +1,15 @@
-import type { JSX } from 'react'
-import clsx from 'clsx'
-import { languages } from '../languages'
-import { getFarewellText } from '../utils'
+import type { JSX } from 'react';
+import clsx from 'clsx';
+import { languages } from '../languages';
+import { getFarewellText } from '../utils';
 
 type GameStatusProps = {
-    isGameWon: boolean
-    isGameLost: boolean
-    isGameOver: boolean
-    isLastGuessIncorrect: boolean | string
-    wrongGuessCount: number
-}
+    isGameWon: boolean;
+    isGameLost: boolean;
+    isGameOver: boolean;
+    isLastGuessIncorrect: boolean | string;
+    wrongGuessCount: number;
+};
 
 export default function GameStatus({
     isGameWon,
@@ -22,7 +22,7 @@ export default function GameStatus({
         won: isGameWon,
         lost: isGameLost,
         farewell: !isGameOver && isLastGuessIncorrect,
-    })
+    });
     return (
         <section aria-live="polite" role="status" className={gameStatusClass}>
             {!isGameOver && isLastGuessIncorrect && (
@@ -45,5 +45,5 @@ export default function GameStatus({
                 </>
             )}
         </section>
-    )
+    );
 }

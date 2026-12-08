@@ -1,13 +1,13 @@
-import type { JSX } from 'react'
-import { clsx } from 'clsx'
+import type { JSX } from 'react';
+import { clsx } from 'clsx';
 
 type KeyboardProps = {
-    alphabet: string
-    guessedLetters: string[]
-    currentWord: string
-    isGameOver: boolean
-    addGuessedLetter: (letter: string) => void
-}
+    alphabet: string;
+    guessedLetters: string[];
+    currentWord: string;
+    isGameOver: boolean;
+    addGuessedLetter: (letter: string) => void;
+};
 
 export default function Keyboard({
     alphabet,
@@ -17,13 +17,13 @@ export default function Keyboard({
     addGuessedLetter,
 }: KeyboardProps): JSX.Element {
     const keyboardElements: JSX.Element[] = alphabet.split('').map((letter) => {
-        const isGuessed: boolean = guessedLetters.includes(letter)
-        const isCorrect: boolean = isGuessed && currentWord.includes(letter)
-        const isWrong: boolean = isGuessed && !currentWord.includes(letter)
+        const isGuessed: boolean = guessedLetters.includes(letter);
+        const isCorrect: boolean = isGuessed && currentWord.includes(letter);
+        const isWrong: boolean = isGuessed && !currentWord.includes(letter);
         const className: string = clsx({
             correct: isCorrect,
             wrong: isWrong,
-        })
+        });
 
         return (
             <button
@@ -36,8 +36,8 @@ export default function Keyboard({
             >
                 {letter.toUpperCase()}
             </button>
-        )
-    })
+        );
+    });
 
-    return <section className="keyboard">{keyboardElements}</section>
+    return <section className="keyboard">{keyboardElements}</section>;
 }

@@ -1,4 +1,4 @@
-import type { JSX } from 'react'
+import type { JSX } from 'react';
 
 export default function Header(): JSX.Element {
     return (
@@ -9,5 +9,5 @@ export default function Header(): JSX.Element {
                 safe from Assembly!
             </p>
         </header>
-    )
+    );
 }

@@ -1,11 +1,11 @@
-import { words } from './words'
+import { words } from './words';
 
 const getRandomIndex = (array: string[]): number => {
-    return Math.floor(Math.random() * array.length)
-}
+    return Math.floor(Math.random() * array.length);
+};
 
 export function getRandomWord(): string {
-    return words[getRandomIndex(words)]
+    return words[getRandomIndex(words)];
 }
 
 export function getFarewellText(language: string): string {
@@ -22,7 +22,7 @@ export function getFarewellText(language: string): string {
         `${language}, it's been real`,
         `${language}, your watch has ended`,
         `${language} has left the building`,
-    ]
+    ];
 
-    return options[getRandomIndex(options)]
+    return options[getRandomIndex(options)];
 }

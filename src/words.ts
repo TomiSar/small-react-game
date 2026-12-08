@@ -481,4 +481,4 @@ export const words: string[] = [
     'yellow',
     'yesterday',
     'young',
-]
+];

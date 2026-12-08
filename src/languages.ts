@@ -1,4 +1,4 @@
-import type { Language } from './types'
+import type { Language } from './types';
 
 export const languages: Language[] = [
     {
@@ -46,4 +46,4 @@ export const languages: Language[] = [
         backgroundColor: '#2D519F',
         color: '#F9F4DA',
     },
-]
+];

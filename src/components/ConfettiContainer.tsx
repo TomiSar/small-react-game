@@ -1,13 +1,13 @@
-import type { JSX } from 'react'
-import Confetti from 'react-confetti'
+import type { JSX } from 'react';
+import Confetti from 'react-confetti';
 
 type ConfettiContainerProps = {
-    isGameWon: boolean
-}
+    isGameWon: boolean;
+};
 
 export default function ConfettiContainer({
     isGameWon,
 }: ConfettiContainerProps): JSX.Element | null {
-    if (!isGameWon) return null
-    else return <Confetti recycle={false} numberOfPieces={1000} />
+    if (!isGameWon) return null;
+    else return <Confetti recycle={false} numberOfPieces={1000} />;
 }
